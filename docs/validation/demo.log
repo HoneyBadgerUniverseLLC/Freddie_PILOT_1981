@@ -1,0 +1,34 @@
+
+FREDDIE PILOT — James (Freddie) Temple, 1981
+KIM-1  /  NMOS 6502 emulation  /  4 KiB RAM
+Original monitor LOAD accepted 2640 bytes; verified every byte.
+
+0200 20
+FREDDIE PILOT 1981 / 4K REPAIR
+>
+[Demonstration: entering a short PILOT program through the editor.]
+IT:FREDDIE PILOT 1981
+
+>IT:45 YEARS LATER
+
+>IT:STILL RUNNING!
+
+>IE:
+
+>
+[B — list first line; P — execute.]
+
+T:FREDDIE PILOT 1981
+>
+FREDDIE PILOT 1981
+45 YEARS LATER
+STILL RUNNING!
+
+KIM
+0200 20
+[Native app instructions: 8,841; original monitor instructions: 285,454]
+[Returning to the editor; your original code is ready for commands.]
+
+0200 20
+FREDDIE PILOT 1981 / 4K REPAIR
+>

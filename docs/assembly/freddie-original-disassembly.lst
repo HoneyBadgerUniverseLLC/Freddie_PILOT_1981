@@ -1,0 +1,801 @@
+; FREDDIE PILOT — original 1981 notebook bytes, analysis disassembly
+; Author: James (Freddie) Temple. Editor V3.0, interpreter V4.0.
+; NOT an original assembler source file or a runnable repaired image.
+; The exact transcription (including ambiguities) is transcription/pages.txt.
+; Duplicate transcription pair at $0418 removed, $0787 kept untranscribed;
+; all remaining gaps retained. No runtime repairs applied to this listing.
+; Mnemonics are mechanically decoded, not recovered symbolic labels.
+; ADDRESS  HEX BYTES                 INSTRUCTION
+
+0200  20 43 02                 JSR $0243
+0203  A9 00                    LDA #$00
+0205  A0 01                    LDY #$01
+0207  20 49 02                 JSR $0249
+020A  20 2F 1E                 JSR $1e2f
+020D  A9 3E                    LDA #$3e
+020F  20 A0 1E                 JSR $1ea0
+0212  20 5A 1E                 JSR $1e5a
+0215  C9 03                    CMP #$03
+0217  F0 44                    BEQ $025d
+0219  C9 55                    CMP #$55
+021B  F0 5F                    BEQ $027c
+021D  C9 44                    CMP #$44
+021F  F0 5E                    BEQ $027f
+0221  C9 42                    CMP #$42
+0223  F0 5D                    BEQ $0282
+0225  C9 45                    CMP #$45
+0227  F0 5C                    BEQ $0285
+0229  C9 46                    CMP #$46
+022B  F0 5B                    BEQ $0288
+022D  C9 4D                    CMP #$4d
+022F  F0 66                    BEQ $0297
+0231  C9 49                    CMP #$49
+0233  F0 56                    BEQ $028b
+0235  C9 4B                    CMP #$4b
+0237  F0 55                    BEQ $028e
+0239  C9 57                    CMP #$57
+023B  F0 54                    BEQ $0291
+023D  C9 50                    CMP #$50
+023F  F0 53                    BEQ $0294
+0241  D0 BD                    BNE $0200
+0243  A9 0C                    LDA #$0c
+0245  20 A0 1E                 JSR $1ea0
+0248  60                       RTS
+0249  85 EA                    STA $ea
+024B  84 EB                    STY $eb
+024D  A0 00                    LDY #$00
+024F  B1 EA                    LDA ($ea),Y
+0251  C9 00                    CMP #$00
+0253  F0 07                    BEQ $025c
+0255  20 A0 1E                 JSR $1ea0
+0258  E6 EA                    INC $ea
+025A  D0 F1                    BNE $024d
+025C  60                       RTS
+025D  20 02 04                 JSR $0402
+0260  A9 00                    LDA #$00
+0262  A0 FF                    LDY #$ff
+0264  91 E4                    STA ($e4),Y
+0266  C8                       INY
+0267  C0 FF                    CPY #$ff
+0269  D0 F9                    BNE $0264
+026B  E6 E5                    INC $e5
+026D  A5 E5                    LDA $e5
+026F  C9 10                    CMP #$10
+0271  D0 ED                    BNE $0260
+0273  A9 FF                    LDA #$ff
+0275  A0 00                    LDY #$00
+0277  91 E0                    STA ($e0),Y
+0279  4C 82 02                 JMP $0282
+027C  4C DA 02                 JMP $02da
+027F  4C FF 02                 JMP $02ff
+0282  4C 15 03                 JMP $0315
+0285  4C 1B 03                 JMP $031b
+0288  4C 30 03                 JMP $0330
+028B  4C 7A 03                 JMP $037a
+028E  4C B7 03                 JMP $03b7
+0291  4C D2 03                 JMP $03d2
+0294  4C 00 05                 JMP $0500
+0297  A2 FF                    LDX #$ff
+0299  86 F2                    STX $f2
+029B  9A                       TXS
+029C  20 88 1E                 JSR $1e88
+029F  4C 4F 1C                 JMP $1c4f
+02A2  A0 FF                    LDY #$ff
+02A4  C8                       INY
+02A5  B1 E4                    LDA ($e4),Y
+02A7  C9 00                    CMP #$00
+02A9  F0 11                    BEQ $02bc
+02AB  C9 FF                    CMP #$ff
+02AD  F0 0E                    BEQ $02bd
+02AF  C9 0D                    CMP #$0d
+02B1  F0 09                    BEQ $02bc
+02B3  84 E9                    STY $e9
+02B5  20 A0 1E                 JSR $1ea0
+02B8  A4 E9                    LDY $e9
+02BA  10 E8                    BPL $02a4
+02BC  60                       RTS
+02BD  4C C9 02                 JMP $02c9
+02C0  A0 00                    LDY #$00
+02C2  B1 E4                    LDA ($e4),Y
+02C4  C9 FF                    CMP #$ff
+02C6  F0 01                    BEQ $02c9
+02C8  60                       RTS
+02C9  20 2F 1E                 JSR $1e2f
+02CC  A9 C7                    LDA #$c7
+02CE  A0 01                    LDY #$01
+02D0  20 49 02                 JSR $0249
+02D3  A2 FF                    LDX #$ff
+02D5  9A                       TXS
+02D6  EA                       NOP
+02D7  4C 0A 02                 JMP $020a
+02DA  20 66 03                 JSR $0366
+02DD  20 F4 03                 JSR $03f4
+02E0  20 F4 03                 JSR $03f4
+02E3  A0 00                    LDY #$00
+02E5  B1 E4                    LDA ($e4),Y
+02E7  C9 0D                    CMP #$0d
+02E9  D0 F5                    BNE $02e0
+02EB  20 FB 03                 JSR $03fb
+02EE  C6 EC                    DEC $ec
+02F0  D0 EB                    BNE $02dd
+02F2  A9 01                    LDA #$01
+02F4  85 E8                    STA $e8
+02F6  20 2F 1E                 JSR $1e2f
+02F9  20 A2 02                 JSR $02a2
+02FC  4C 0A 02                 JMP $020a
+02FF  20 66 03                 JSR $0366
+0302  20 FB 03                 JSR $03fb
+0305  20 C0 02                 JSR $02c0
+0308  C9 0D                    CMP #$0d
+030A  D0 F6                    BNE $0302
+030C  20 FB 03                 JSR $03fb
+030F  C6 EC                    DEC $ec
+0311  D0 EF                    BNE $0302
+0313  F0 DD                    BEQ $02f2
+0315  20 02 04                 JSR $0402
+0318  4C F2 02                 JMP $02f2
+031B  A0 00                    LDY #$00
+031D  B1 E4                    LDA ($e4),Y
+031F  C9 FF                    CMP #$ff
+0321  F0 06                    BEQ $0329
+0323  20 FB 03                 JSR $03fb
+0326  4C 1B 03                 JMP $031b
+0329  A2 01                    LDX #$01
+032B  86 EC                    STX $ec
+032D  4C DD 02                 JMP $02dd
+0330  20 02 04                 JSR $0402
+0333  A2 FF                    LDX #$ff
+0335  E8                       INX
+0336  20 5A 1E                 JSR $1e5a
+0339  C9 08                    CMP #$08
+033B  F0 09                    BEQ $0346
+033D  C9 0D                    CMP #$0d
+033F  F0 0A                    BEQ $034b
+0341  95 00                    STA $00,X
+0343  4C 35 03                 JMP $0335
+0346  CA                       DEX
+0347  CA                       DEX
+0348  4C 35 03                 JMP $0335
+034B  86 E8                    STX $e8
+034D  A0 FF                    LDY #$ff
+034F  A2 FF                    LDX #$ff
+0351  C8                       INY
+0352  E8                       INX
+0353  E4 E8                    CPX $e8
+0355  F0 0C                    BEQ $0363
+0357  B5 00                    LDA $00,X
+0359  D1 E4                    CMP ($e4),Y
+035B  F0 F4                    BEQ $0351
+035D  20 6C 03                 JSR $036c
+0360  4C 4D 03                 JMP $034d
+0363  4C F2 02                 JMP $02f2
+0366  20 9D 1F                 JSR $1f9d
+0369  85 EC                    STA $ec
+036B  60                       RTS
+036C  20 FB 03                 JSR $03fb
+036F  20 C0 02                 JSR $02c0
+0372  C9 0D                    CMP #$0d
+0374  D0 F6                    BNE $036c
+0376  20 FB 03                 JSR $03fb
+0379  60                       RTS
+037A  A2 01                    LDX #$01
+037C  86 E8                    STX $e8
+037E  20 5F 04                 JSR $045f
+0381  20 21 04                 JSR $0421
+0384  20 5A 1E                 JSR $1e5a
+0387  C9 08                    CMP #$08
+0389  F0 14                    BEQ $039f
+038B  A0 00                    LDY #$00
+038D  91 E4                    STA ($e4),Y
+038F  20 FB 03                 JSR $03fb
+0392  C9 0D                    CMP #$0d
+0394  F0 06                    BEQ $039c
+0396  C9 1B                    CMP #$1b
+0398  F0 11                    BEQ $03ab
+039A  D0 E2                    BNE $037e
+039C  4C 29 03                 JMP $0329
+039F  20 F4 03                 JSR $03f4
+03A2  20 39 04                 JSR $0439
+03A5  20 2D 04                 JSR $042d
+03A8  4C 7E 03                 JMP $037e
+03AB  20 54 04                 JSR $0454
+03AE  20 21 04                 JSR $0421
+03B1  20 9D 1F                 JSR $1f9d
+03B4  4C 8B 03                 JMP $038b
+03B7  A2 01                    LDX #$01
+03B9  86 E8                    STX $e8
+03BB  20 39 04                 JSR $0439
+03BE  20 2D 04                 JSR $042d
+03C1  A0 00                    LDY #$00
+03C3  B1 E4                    LDA ($e4),Y
+03C5  C9 0D                    CMP #$0d
+03C7  D0 F2                    BNE $03bb
+03C9  20 39 04                 JSR $0439
+03CC  20 2D 04                 JSR $042d
+03CF  4C 0A 02                 JMP $020a
+03D2  20 66 03                 JSR $0366
+03D5  AA                       TAX
+03D6  CA                       DEX
+03D7  20 C0 02                 JSR $02c0
+03DA  85 ED                    STA $ed
+03DC  20 A0 1E                 JSR $1ea0
+03DF  20 FB 03                 JSR $03fb
+03E2  A5 ED                    LDA $ed
+03E4  C9 0D                    CMP #$0d
+03E6  D0 EF                    BNE $03d7
+03E8  A9 0A                    LDA #$0a
+03EA  20 A0 1E                 JSR $1ea0
+03ED  E0 00                    CPX #$00
+03EF  D0 E5                    BNE $03d6
+03F1  4C 0A 02                 JMP $020a
+03F4  20 F0 08                 JSR $08f0
+03F7  18                       CLC
+03F8  60                       RTS
+03F9  EA                       NOP
+03FA  EA                       NOP
+03FB  E6 E4                    INC $e4
+03FD  D0 02                    BNE $0401
+03FF  E6 E5                    INC $e5
+0401  60                       RTS
+0402  A5 E0                    LDA $e0
+0404  85 E4                    STA $e4
+0406  A5 E1                    LDA $e1
+0408  85 E5                    STA $e5
+040A  60                       RTS
+040B  18                       CLC
+040C  A5 E4                    LDA $e4
+040E  65 E8                    ADC $e8
+0410  85 E4                    STA $e4
+0412  A5 E5                    LDA $e5
+0414  69 00                    ADC #$00
+0416  85 E5                    STA $e5
+0418  C5 E3                    CMP $e3
+041A  30 04                    BMI $0420
+041C  A5 E4                    LDA $e4
+041E  C5 E2                    CMP $e2
+0420  60                       RTS
+0421  18                       CLC
+0422  A5 E2                    LDA $e2
+0424  65 E8                    ADC $e8
+0426  85 E2                    STA $e2
+0428  90 02                    BCC $042c
+042A  E6 E3                    INC $e3
+042C  60                       RTS
+042D  38                       SEC
+042E  A5 E2                    LDA $e2
+0430  E5 E8                    SBC $e8
+0432  85 E2                    STA $e2
+0434  B0 02                    BCS $0438
+0436  C6 E3                    DEC $e3
+0438  60                       RTS
+0439  A5 E4                    LDA $e4
+043B  85 E6                    STA $e6
+043D  A5 E5                    LDA $e5
+043F  85 E7                    STA $e7
+0441  A4 E8                    LDY $e8
+0443  B1 E6                    LDA ($e6),Y
+0445  A0 00                    LDY #$00
+0447  91 E6                    STA ($e6),Y
+0449  A5 E6                    LDA $e6
+044B  A6 E7                    LDX $e7
+044D  C5 E2                    CMP $e2
+044F  D0 04                    BNE $0455
+0451  E4 E3                    CPX $e3
+0453  F0 09                    BEQ $045e
+0455  E6 E6                    INC $e6
+0457  D0 E8                    BNE $0441
+0459  E6 E7                    INC $e7
+045B  B8                       CLV
+045C  50 E3                    BVC $0441
+045E  60                       RTS
+045F  A5 E2                    LDA $e2
+0461  85 E6                    STA $e6
+0463  A5 E3                    LDA $e3
+0465  85 E7                    STA $e7
+0467  A0 00                    LDY #$00
+0469  B1 E6                    LDA ($e6),Y
+046B  A4 E8                    LDY $e8
+046D  91 E6                    STA ($e6),Y
+046F  A5 E6                    LDA $e6
+0471  A6 E7                    LDX $e7
+0473  C5 E4                    CMP $e4
+0475  D0 04                    BNE $047b
+0477  E4 E5                    CPX $e5
+0479  F0 0D                    BEQ $0488
+047B  38                       SEC
+047C  E9 01                    SBC #$01
+047E  85 E6                    STA $e6
+0480  8A                       TXA
+0481  E9 00                    SBC #$00
+0483  85 E7                    STA $e7
+0485  B8                       CLV
+0486  50 DF                    BVC $0467
+0488  60                       RTS
+; GAP $0489-$04FF: untranscribed; no bytes invented
+0500  20 C8 07                 JSR $07c8
+0503  20 5D 05                 JSR $055d
+0506  C9 54                    CMP #$54
+0508  F0 32                    BEQ $053c
+050A  C9 41                    CMP #$41
+050C  F0 31                    BEQ $053f
+050E  C9 59                    CMP #$59
+0510  F0 30                    BEQ $0542
+0512  C9 58                    CMP #$58
+0514  F0 2F                    BEQ $0545
+0516  C9 4E                    CMP #$4e
+0518  F0 2E                    BEQ $0548
+051A  C9 4D                    CMP #$4d
+051C  F0 2D                    BEQ $054b
+051E  C9 55                    CMP #$55
+0520  F0 2C                    BEQ $054e
+0522  C9 5A                    CMP #$5a
+0524  F0 2B                    BEQ $0551
+0526  C9 52                    CMP #$52
+0528  F0 2A                    BEQ $0554
+052A  C9 42                    CMP #$42
+052C  F0 29                    BEQ $0557
+052E  C9 4A                    CMP #$4a
+0530  F0 28                    BEQ $055a
+0532  C9 45                    CMP #$45
+0534  F0 03                    BEQ $0539
+0536  4C FC 08                 JMP $08fc
+0539  4C 4F 1C                 JMP $1c4f
+053C  4C 86 05                 JMP $0586
+053F  4C AC 05                 JMP $05ac
+0542  4C DE 05                 JMP $05de
+0545  4C 11 06                 JMP $0611
+0548  4C 72 06                 JMP $0672
+054B  4C 7E 06                 JMP $067e
+054E  4C AA 06                 JMP $06aa
+0551  4C 79 07                 JMP $0779
+0554  4C E4 06                 JMP $06e4
+0557  4C 88 07                 JMP $0788
+055A  4C B2 06                 JMP $06b2
+055D  20 C3 07                 JSR $07c3
+0560  C9 3A                    CMP #$3a
+0562  F0 06                    BEQ $056a
+0564  20 9D 07                 JSR $079d
+0567  4C 5D 05                 JMP $055d
+056A  20 B0 07                 JSR $07b0
+056D  20 C3 07                 JSR $07c3
+0570  60                       RTS
+0571  20 2F 1E                 JSR $1e2f
+0574  20 C3 07                 JSR $07c3
+0577  C9 0D                    CMP #$0d
+0579  F0 08                    BEQ $0583
+057B  20 A0 1E                 JSR $1ea0
+057E  20 9D 07                 JSR $079d
+0581  D0 F1                    BNE $0574
+0583  4C 4F 1C                 JMP $1c4f
+0586  20 A4 07                 JSR $07a4
+0589  20 C3 07                 JSR $07c3
+058C  C9 0D                    CMP #$0d
+058E  F0 10                    BEQ $05a0
+0590  C9 23                    CMP #$23
+0592  F0 12                    BEQ $05a6
+0594  C9 24                    CMP #$24
+0596  F0 11                    BEQ $05a9
+0598  20 A0 1E                 JSR $1ea0
+059B  20 9D 07                 JSR $079d
+059E  D0 E9                    BNE $0589
+05A0  20 2F 1E                 JSR $1e2f
+05A3  4C 03 05                 JMP $0503
+05A6  4C EF 06                 JMP $06ef
+05A9  4C 02 07                 JMP $0702
+05AC  20 A4 07                 JSR $07a4
+05AF  20 C3 07                 JSR $07c3
+05B2  C9 23                    CMP #$23
+05B4  F0 22                    BEQ $05d8
+05B6  C9 24                    CMP #$24
+05B8  F0 21                    BEQ $05db
+05BA  A2 FF                    LDX #$ff
+05BC  E8                       INX
+05BD  20 5A 1E                 JSR $1e5a
+05C0  C9 08                    CMP #$08
+05C2  F0 0A                    BEQ $05ce
+05C4  C9 0D                    CMP #$0d
+05C6  F0 0B                    BEQ $05d3
+05C8  95 00                    STA $00,X
+05CA  E0 2F                    CPX #$2f
+05CC  D0 EE                    BNE $05bc
+05CE  CA                       DEX
+05CF  CA                       DEX
+05D0  4C BC 05                 JMP $05bc
+05D3  86 E8                    STX $e8
+05D5  4C A0 05                 JMP $05a0
+05D8  4C 39 07                 JMP $0739
+05DB  4C 4C 07                 JMP $074c
+05DE  A5 EA                    LDA $ea
+05E0  C9 01                    CMP #$01
+05E2  F0 06                    BEQ $05ea
+05E4  20 A4 07                 JSR $07a4
+05E7  4C A0 05                 JMP $05a0
+05EA  20 B0 07                 JSR $07b0
+05ED  20 C3 07                 JSR $07c3
+05F0  C9 54                    CMP #$54
+05F2  F0 0B                    BEQ $05ff
+05F4  C9 4A                    CMP #$4a
+05F6  F0 0D                    BEQ $0605
+05F8  C9 42                    CMP #$42
+05FA  F0 0F                    BEQ $060b
+05FC  4C FD 07                 JMP $07fd
+05FF  20 9D 07                 JSR $079d
+0602  4C 86 05                 JMP $0586
+0605  20 9D 07                 JSR $079d
+0608  4C B2 06                 JMP $06b2
+060B  20 9D 07                 JSR $079d
+060E  4C 88 07                 JMP $0788
+0611  20 A4 07                 JSR $07a4
+0614  20 C3 07                 JSR $07c3
+0617  AA                       TAX
+0618  BD 00 08                 LDA $0800,X
+061B  85 EC                    STA $ec
+061D  20 A4 07                 JSR $07a4
+0620  20 C3 07                 JSR $07c3
+0623  20 E6 07                 JSR $07e6
+0626  4C 2F 06                 JMP $062f
+0629  EA                       NOP
+062A  EA                       NOP
+062B  EA                       NOP
+062C  EA                       NOP
+062D  EA                       NOP
+062E  EA                       NOP
+062F  20 B0 07                 JSR $07b0
+0632  20 C3 07                 JSR $07c3
+0635  C9 3D                    CMP #$3d
+0637  F0 0E                    BEQ $0647
+0639  C9 3E                    CMP #$3e
+063B  F0 1D                    BEQ $065a
+063D  C9 3C                    CMP #$3c
+063F  F0 26                    BEQ $0667
+0641  20 B7 07                 JSR $07b7
+0644  4C 71 05                 JMP $0571
+0647  20 79 06                 JSR $0679
+064A  F0 07                    BEQ $0653
+064C  A9 00                    LDA #$00
+064E  85 EA                    STA $ea
+0650  4C A0 05                 JMP $05a0
+0653  A9 01                    LDA #$01
+0655  85 EA                    STA $ea
+0657  4C A0 05                 JMP $05a0
+065A  20 79 06                 JSR $0679
+065D  F0 02                    BEQ $0661
+065F  B0 03                    BCS $0664
+0661  4C 4C 06                 JMP $064c
+0664  4C 53 06                 JMP $0653
+0667  20 79 06                 JSR $0679
+066A  90 03                    BCC $066f
+066C  4C 4C 06                 JMP $064c
+066F  4C 53 06                 JMP $0653
+0672  A5 EA                    LDA $ea
+0674  C9 00                    CMP #$00
+0676  4C E2 05                 JMP $05e2
+0679  A5 EC                    LDA $ec
+067B  C5 ED                    CMP $ed
+067D  60                       RTS
+067E  20 A4 07                 JSR $07a4
+0681  A0 FF                    LDY #$ff
+0683  A2 FF                    LDX #$ff
+0685  E8                       INX
+0686  C8                       INY
+0687  B1 E4                    LDA ($e4),Y
+0689  C9 2C                    CMP #$2c
+068B  F0 17                    BEQ $06a4
+068D  C9 0D                    CMP #$0d
+068F  F0 16                    BEQ $06a7
+0691  D5 00                    CMP $00,X
+0693  F0 F0                    BEQ $0685
+0695  20 9D 07                 JSR $079d
+0698  20 C3 07                 JSR $07c3
+069B  C9 2C                    CMP #$2c
+069D  D0 F6                    BNE $0695
+069F  20 9D 07                 JSR $079d
+06A2  D0 DD                    BNE $0681
+06A4  4C 53 06                 JMP $0653
+06A7  4C 4C 06                 JMP $064c
+06AA  20 13 08                 JSR $0813
+06AD  4C B2 06                 JMP $06b2
+06B0  EA                       NOP
+06B1  EA                       NOP
+06B2  20 A4 07                 JSR $07a4
+06B5  20 C3 07                 JSR $07c3
+06B8  85 DF                    STA $df
+06BA  20 E2 07                 JSR $07e2
+06BD  20 C3 07                 JSR $07c3
+06C0  C9 25                    CMP #$25
+06C2  F0 0A                    BEQ $06ce
+06C4  C9 FF                    CMP #$ff
+06C6  F0 19                    BEQ $06e1
+06C8  20 9D 07                 JSR $079d
+06CB  4C BD 06                 JMP $06bd
+06CE  20 9D 07                 JSR $079d
+06D1  20 C3 07                 JSR $07c3
+06D4  C5 DF                    CMP $df
+06D6  F0 03                    BEQ $06db
+06D8  4C BD 06                 JMP $06bd
+06DB  20 A4 07                 JSR $07a4
+06DE  4C A0 05                 JMP $05a0
+06E1  4C 71 05                 JMP $0571
+06E4  20 22 08                 JSR $0822
+06E7  4C DB 06                 JMP $06db
+06EA  EA                       NOP
+06EB  EA                       NOP
+06EC  EA                       NOP
+06ED  EA                       NOP
+06EE  EA                       NOP
+06EF  20 9D 07                 JSR $079d
+06F2  20 C3 07                 JSR $07c3
+06F5  AA                       TAX
+06F6  BD 00 08                 LDA $0800,X
+06F9  20 3B 1E                 JSR $1e3b
+06FC  20 9D 07                 JSR $079d
+06FF  4C B9 05                 JMP $05b9
+0702  20 9D 07                 JSR $079d
+0705  20 C3 07                 JSR $07c3
+0708  85 EC                    STA $ec
+070A  A2 FF                    LDX #$ff
+070C  E8                       INX
+070D  B5 30                    LDA $30,X
+070F  C5 EC                    CMP $ec
+0711  F0 0F                    BEQ $0722
+0713  C9 03                    CMP #$03
+0715  F0 CA                    BEQ $06e1
+0717  86 E8                    STX $e8
+0719  18                       CLC
+071A  A5 E8                    LDA $e8
+071C  69 10                    ADC #$10
+071E  AA                       TAX
+071F  4C 0D 07                 JMP $070d
+0722  A0 00                    LDY #$00
+0724  E8                       INX
+0725  B5 30                    LDA $30,X
+0727  84 EC                    STY $ec
+0729  20 A0 1E                 JSR $1ea0
+072C  A4 EC                    LDY $ec
+072E  C8                       INY
+072F  C0 0E                    CPY #$0e
+0731  D0 F1                    BNE $0724
+0733  20 9D 07                 JSR $079d
+0736  4C B9 05                 JMP $05b9
+0739  20 9D 07                 JSR $079d
+073C  20 C3 07                 JSR $07c3
+073F  85 EC                    STA $ec
+0741  20 9D 1F                 JSR $1f9d
+0744  A6 EC                    LDX $ec
+0746  9D 00 08                 STA $0800,X
+0749  4C A0 05                 JMP $05a0
+074C  20 9D 07                 JSR $079d
+074F  20 C3 07                 JSR $07c3
+0752  91 D2                    STA ($d2),Y
+0754  E6 D2                    INC $d2
+0756  A0 FF                    LDY #$ff
+0758  C8                       INY
+0759  84 EC                    STY $ec
+075B  20 5A 1E                 JSR $1e5a
+075E  A4 EC                    LDY $ec
+0760  C9 0D                    CMP #$0d
+0762  F0 05                    BEQ $0769
+0764  91 D2                    STA ($d2),Y
+0766  4C 58 07                 JMP $0758
+0769  18                       CLC
+076A  A5 D2                    LDA $d2
+076C  69 0F                    ADC #$0f
+076E  85 D2                    STA $d2
+0770  A9 03                    LDA #$03
+0772  A0 00                    LDY #$00
+0774  91 D2                    STA ($d2),Y
+0776  4C A0 05                 JMP $05a0
+0779  20 A4 07                 JSR $07a4
+077C  20 C3 07                 JSR $07c3
+077F  A9 00                    LDA #$00
+0781  9D 00 08                 STA $0800,X
+0784  4C A0 05                 JMP $05a0
+; GAP $0787-$0787: untranscribed; no bytes invented
+0788  20 A4 07                 JSR $07a4
+078B  20 C3 07                 JSR $07c3
+078E  AA                       TAX
+078F  BD 00 08                 LDA $0800,X
+0792  F8                       SED
+0793  18                       CLC
+0794  69 01                    ADC #$01
+0796  9D 00 08                 STA $0800,X
+0799  D8                       CLD
+079A  4C A0 05                 JMP $05a0
+079D  E6 E4                    INC $e4
+079F  D0 02                    BNE $07a3
+07A1  E6 E5                    INC $e5
+07A3  60                       RTS
+07A4  18                       CLC
+07A5  A5 E4                    LDA $e4
+07A7  69 02                    ADC #$02
+07A9  85 E4                    STA $e4
+07AB  90 02                    BCC $07af
+07AD  E6 E5                    INC $e5
+07AF  60                       RTS
+07B0  4C F0 08                 JMP $08f0
+07B3  EA                       NOP
+07B4  EA                       NOP
+07B5  EA                       NOP
+07B6  EA                       NOP
+07B7  38                       SEC
+07B8  A5 E4                    LDA $e4
+07BA  E9 04                    SBC #$04
+07BC  85 E4                    STA $e4
+07BE  B0 02                    BCS $07c2
+07C0  C6 E5                    DEC $e5
+07C2  60                       RTS
+07C3  A0 00                    LDY #$00
+07C5  B1 E4                    LDA ($e4),Y
+07C7  60                       RTS
+07C8  20 0A 08                 JSR $080a
+07CB  A9 30                    LDA #$30
+07CD  85 D2                    STA $d2
+07CF  A9 00                    LDA #$00
+07D1  85 D3                    STA $d3
+07D3  EA                       NOP
+07D4  A0 FF                    LDY #$ff
+07D6  C8                       INY
+07D7  91 D2                    STA ($d2),Y
+07D9  C0 9F                    CPY #$9f
+07DB  D0 F9                    BNE $07d6
+07DD  A9 0C                    LDA #$0c
+07DF  20 A0 1E                 JSR $1ea0
+07E2  20 31 08                 JSR $0831
+07E5  60                       RTS
+07E6  C9 1B                    CMP #$1b
+07E8  D0 0C                    BNE $07f6
+07EA  20 9D 07                 JSR $079d
+07ED  20 C3 07                 JSR $07c3
+07F0  85 ED                    STA $ed
+07F2  20 B0 07                 JSR $07b0
+07F5  60                       RTS
+07F6  AA                       TAX
+07F7  BD 00 08                 LDA $0800,X
+07FA  85 ED                    STA $ed
+07FC  60                       RTS
+07FD  C9 55                    CMP #$55
+07FF  F0 03                    BEQ $0804
+0801  4C 71 05                 JMP $0571
+0804  20 9D 07                 JSR $079d
+0807  4C AA 06                 JMP $06aa
+080A  A9 60                    LDA #$60
+080C  85 D0                    STA $d0
+080E  A9 08                    LDA #$08
+0810  85 D1                    STA $d1
+0812  60                       RTS
+0813  A0 00                    LDY #$00
+0815  A5 E4                    LDA $e4
+0817  91 D0                    STA ($d0),Y
+0819  E6 D0                    INC $d0
+081B  A5 E5                    LDA $e5
+081D  91 D0                    STA ($d0),Y
+081F  E6 D0                    INC $d0
+0821  60                       RTS
+0822  C6 D0                    DEC $d0
+0824  A0 00                    LDY #$00
+0826  B1 D0                    LDA ($d0),Y
+0828  85 E5                    STA $e5
+082A  C6 D0                    DEC $d0
+082C  B1 D0                    LDA ($d0),Y
+082E  85 E4                    STA $e4
+0830  60                       RTS
+0831  A5 E0                    LDA $e0
+0833  85 E4                    STA $e4
+0835  A5 E1                    LDA $e1
+0837  85 E5                    STA $e5
+0839  60                       RTS
+; GAP $083A-$08EF: untranscribed; no bytes invented
+08F0  38                       SEC
+08F1  A5 E4                    LDA $e4
+08F3  E9 01                    SBC #$01
+08F5  85 E4                    STA $e4
+08F7  B0 02                    BCS $08fb
+08F9  C6 E5                    DEC $e5
+08FB  60                       RTS
+08FC  C9 43                    CMP #$43
+08FE  F0 0A                    BEQ $090a
+0900  C9 51                    CMP #$51
+0902  F0 03                    BEQ $0907
+0904  4C 71 05                 JMP $0571
+0907  4C 67 09                 JMP $0967
+090A  20 A4 07                 JSR $07a4
+090D  20 C3 07                 JSR $07c3
+0910  85 ED                    STA $ed
+0912  20 A4 07                 JSR $07a4
+0915  A2 00                    LDX #$00
+0917  20 78 09                 JSR $0978
+091A  20 9D 07                 JSR $079d
+091D  20 C3 07                 JSR $07c3
+0920  C9 0D                    CMP #$0d
+0922  F0 0F                    BEQ $0933
+0924  C9 2B                    CMP #$2b
+0926  F0 15                    BEQ $093d
+0928  C9 2D                    CMP #$2d
+092A  F0 1F                    BEQ $094b
+092C  C9 2A                    CMP #$2a
+092E  F0 29                    BEQ $0959
+0930  4C 71 05                 JMP $0571
+0933  A5 10                    LDA $10
+0935  A6 ED                    LDX $ed
+0937  9D 00 08                 STA $0800,X
+093A  4C 03 05                 JMP $0503
+093D  20 9D 07                 JSR $079d
+0940  A2 01                    LDX #$01
+0942  20 78 09                 JSR $0978
+0945  20 8F 09                 JSR $098f
+0948  4C 03 05                 JMP $0503
+094B  20 9D 07                 JSR $079d
+094E  A2 01                    LDX #$01
+0950  20 78 09                 JSR $0978
+0953  20 9E 09                 JSR $099e
+0956  4C 03 05                 JMP $0503
+0959  20 9D 07                 JSR $079d
+095C  A2 01                    LDX #$01
+095E  20 78 09                 JSR $0978
+0961  20 A7 09                 JSR $09a7
+0964  4C 03 05                 JMP $0503
+0967  20 A4 07                 JSR $07a4
+096A  20 9D 07                 JSR $079d
+096D  20 C3 07                 JSR $07c3
+0970  85 20                    STA $20
+0972  20 C2 09                 JSR $09c2
+0975  4C 03 05                 JMP $0503
+0978  20 C3 07                 JSR $07c3
+097B  C9 1B                    CMP #$1b
+097D  D0 09                    BNE $0988
+097F  20 9D 07                 JSR $079d
+0982  20 C3 07                 JSR $07c3
+0985  95 10                    STA $10,X
+0987  60                       RTS
+0988  A8                       TAY
+0989  B9 00 08                 LDA $0800,Y
+098C  95 10                    STA $10,X
+098E  60                       RTS
+098F  F8                       SED
+0990  18                       CLC
+0991  A5 10                    LDA $10
+0993  65 11                    ADC $11
+0995  85 12                    STA $12
+0997  D8                       CLD
+0998  A6 ED                    LDX $ed
+099A  9D 00 08                 STA $0800,X
+099D  60                       RTS
+099E  F8                       SED
+099F  38                       SEC
+09A0  A5 10                    LDA $10
+09A2  E5 11                    SBC $11
+09A4  4C 95 09                 JMP $0995
+09A7  A5 10                    LDA $10
+09A9  A6 11                    LDX $11
+09AB  E0 00                    CPX #$00
+; GAP $09AD-$09AE: untranscribed; no bytes invented
+09AF  E0 01                    CPX #$01
+09B1  F0 0C                    BEQ $09bf
+09B3  F8                       SED
+09B4  18                       CLC
+09B5  65 10                    ADC $10
+09B7  D8                       CLD
+09B8  CA                       DEX
+09B9  D0 F4                    BNE $09af
+09BB  F0 F2                    BEQ $09af
+09BD  A9 00                    LDA #$00
+09BF  4C 95 09                 JMP $0995
+09C2  F8                       SED
+09C3  38                       SEC
+09C4  A5 13                    LDA $13
+09C6  65 16                    ADC $16
+09C8  65 17                    ADC $17
+09CA  85 12                    STA $12
+09CC  A2 04                    LDX #$04
+09CE  B5 12                    LDA $12,X
+09D0  95 13                    STA $13,X
+09D2  CA                       DEX
+09D3  10 F9                    BPL $09ce
+09D5  D8                       CLD
+09D6  85 12                    STA $12
+09D8  C5 20                    CMP $20
+09DA  F0 02                    BEQ $09de
+09DC  B0 E4                    BCS $09c2
+09DE  A2 5A                    LDX #$5a
+09E0  9D 00 08                 STA $0800,X
+09E3  60                       RTS
